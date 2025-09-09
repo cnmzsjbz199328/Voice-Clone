@@ -1,0 +1,7 @@
+{
+  "name": "Voice Clone Studio",
+  "description": "An application to clone a voice from a reference audio file and generate new speech using text-to-speech. Utilizes the mrfakename/E2-F5-TTS model on Hugging Face.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
